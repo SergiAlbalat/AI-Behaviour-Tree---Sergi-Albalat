@@ -4,7 +4,7 @@ using UnityEngine;
 public class AttackSO : NodeSO
 {
     public override bool StartCondition(EnemyBehaviour enemy) => enemy.attack.GetCheck();
-    public override bool EndCondition(EnemyBehaviour enemy) => !enemy.attack.GetCheck();
+    public override bool EndCondition(EnemyBehaviour enemy) => !enemy.attack.GetCheck() || enemy.die.GetCheck();
     public override void OnStart(EnemyBehaviour enemy)
     {
         enemy.moveBehaviour.StopMovement();

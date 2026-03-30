@@ -59,6 +59,7 @@ public class EnemyBehaviour : MonoBehaviour, IHurtable
     public void OnHurt()
     {
         _currentHP--;
+        Debug.Log("Enemy HP: " + _currentHP);
         if(_currentHP <= 0)
         {
             die.SetCheck(true);
@@ -68,7 +69,7 @@ public class EnemyBehaviour : MonoBehaviour, IHurtable
     {
         _currentNode.OnUpdate(this);
     }
-    private void ChangeNode()
+    public void ChangeNode()
     {
         StartCoroutine(WaitToTheEndOfFrame());
     }

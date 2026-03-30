@@ -836,7 +836,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cdcbc30aba2d21e479ecdc1e3b1d7d33, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Player
-  speed: 5
+  speed: 10
 --- !u!143 &1259830193
 CharacterController:
   m_ObjectHideFlags: 0
